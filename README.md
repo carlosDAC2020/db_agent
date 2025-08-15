@@ -2,6 +2,8 @@
 
 Un sistema de chat interactivo que permite a los usuarios consultar una base de datos PostgreSQL utilizando lenguaje natural. Este proyecto utiliza un agente de IA, construido con el framework `FastAgent`, para traducir las preguntas de los usuarios en consultas SQL, ejecutarlas y devolver los resultados de una manera amigable.
 
+![A brief description of the image](/doc/db_chat_initial.png)
+
 ## ✨ Características
 
 -   **Interfaz de Chat Web**: Interactúa con tu base de datos a través de una sencilla interfaz de chat.
